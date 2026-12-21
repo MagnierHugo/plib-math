@@ -1,0 +1,11 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  ci:
+    uses: MagnierHugo/plib-cmake/.github/workflows/ci.yml@v0.1.0
+    secrets: inherit
