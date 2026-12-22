@@ -5,9 +5,4 @@ module;
 
 export module plib.math;
 
-import std;
-import plib.utils;
-
-extern "C++" {
-    #include <plib/math/math.hpp>
-}
+export import plib.math.tensor;

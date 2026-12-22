@@ -4,7 +4,7 @@ cmake_minimum_required(VERSION 4.4)
 include(FetchContent)
 FetchContent_Declare(plib_cmake
     GIT_REPOSITORY https://github.com/MagnierHugo/plib-cmake.git
-    GIT_TAG        v0.1.0
+    GIT_TAG        v0.1.1
     GIT_SHALLOW    TRUE)
 FetchContent_MakeAvailable(plib_cmake)
 FetchContent_GetProperties(plib_cmake SOURCE_DIR PLIB_CMAKE_DIR)
@@ -15,7 +15,13 @@ project(plib_math VERSION 0.1.0 LANGUAGES CXX)
 include(PlibLibrary)
 
 plib_require(utils v0.1.0)
-plib_add_library(math DEPENDS utils MODULES modules/math.cppm)
+plib_add_library(math
+    DEPENDS
+        utils
+    MODULES
+        modules/math.cppm
+        modules/tensor.cppm
+)
 
 plib_add_tests(math
     SOURCES        tests/test_header.cpp
