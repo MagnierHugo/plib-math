@@ -12,4 +12,5 @@ extern "C++" {
 #include <plib/math/equation_string.hpp>
 #include <plib/math/extent.hpp>
 #include <plib/math/tensor_core.hpp>
+#include <plib/math/tensor_log.hpp>
 }
