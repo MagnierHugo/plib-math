@@ -10,6 +10,8 @@
 #include <string_view>
 
 #include "extent.hpp"
+#include "equation_string.hpp"
+#include "plib/utils/fixed_string.hpp"
 
 #endif
 
